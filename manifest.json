@@ -1,0 +1,68 @@
+{
+  "study_id": "AS-033",
+  "title": "Forensic Audit of Gaia DR4 Radial-Velocity-Constrained Single-Planet Orbits: Exact Index-Shift Pipeline Bug, Negative-Mass Overflows, True 3D Mass Recovery, and Misaligned Transiting Architectures (AS-033)",
+  "generated_utc": "2026-12-07T16:00:00Z",
+  "file_count": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2508,
+      "sha256": "262e5fd37f8279c46ce17ac3e01b85600054c87f03975f46b03b6d3542c165f8"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 755,
+      "sha256": "6cc9b6b4f834ea1365a3aea22339079c5fefeaba3d9cb47bba30ce13249454e8"
+    },
+    {
+      "path": "figures/fig1_rv_single_index_shift_proof.png",
+      "bytes": 1125600,
+      "sha256": "b4604a23f6cb80c7fe838af221d4921f5ab72d311b0002e6cd2e85fb90c783e6"
+    },
+    {
+      "path": "figures/fig2_3d_planet_mass_recovery_and_wasp107.png",
+      "bytes": 1008274,
+      "sha256": "687d6c29e71323d359202bfc692fd3f01efca7bb01880f360af462c893f8ff2c"
+    },
+    {
+      "path": "figures/gold12_rv_single_cutout_and_repair_sheet.png",
+      "bytes": 9238318,
+      "sha256": "6f1f253290b3fb06a22bed8928ebc5910328aa1e14a847659433984c3d257596"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5045,
+      "sha256": "1e606d2bcd6c627539af142f721ce578a8167b53a59c6fa3f3d7f1ef85e75817"
+    },
+    {
+      "path": "tables/as033_clean_3d_planets_and_bds.csv",
+      "bytes": 35284,
+      "sha256": "02e134d7206e639dde9812c06ed15d6b58d5bf3620a24c54fcba057de288728a"
+    },
+    {
+      "path": "tables/as033_repaired_accel_jerk_71.csv",
+      "bytes": 77084,
+      "sha256": "0d1d050a986d05fee3efff7d62f8d39ddb33e8123d74add1d3adb3bdf9225233"
+    },
+    {
+      "path": "tables/as033_rv_single_546_complete_audit.csv",
+      "bytes": 453581,
+      "sha256": "928449c334b871524f19ef3bac0d3f45b9d59fd6c57e6049e99f42a8bf76867e"
+    },
+    {
+      "path": "tables/gold12_rv_single_3d_planets.csv",
+      "bytes": 8219,
+      "sha256": "6dd3071fbfbbe59451023cd378ca357cba4fb8c8ee962e0783ff8a3dcce1f3b7"
+    },
+    {
+      "path": "verify_as033.py",
+      "bytes": 14492,
+      "sha256": "69bb00768923272ae2aade0667605d3d6bcfe105738d32592682309aaa0c2cf0"
+    }
+  ]
+}

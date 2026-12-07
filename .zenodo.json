@@ -1,0 +1,33 @@
+{
+  "title": "Forensic Audit of Gaia DR4 Radial-Velocity-Constrained Single-Planet Orbits: Exact Index-Shift Pipeline Bug, Negative-Mass Overflows, True 3D Mass Recovery, and Misaligned Transiting Architectures (AS-033)",
+  "upload_type": "dataset",
+  "description": "Open-data archive for Space Dealer Astronomy Study AS-033 (Slop Dealer Research Institute, Perth, WA, Australia). Complete forensic audit of all 546 orbital solutions (475 unique stars) in gaiadr4.rv_constrained_single_systems cross-matched with gaiadr4.nss_acceleration_astro, gaiadr4.rv_combined_orbital_solutions, gaiadr4.nss_two_body_orbit, gaiadr4.gaia_source, and live NASA Exoplanet Archive pscomppars (6,476 confirmed planets). Key results: (1) Deterministic mathematical proof across all 4 Campbell elements (a0, i, Omega, omega) that all 58 Acceleration and 13 Jerk rows sliced hard-coded parameter indices [5:9] (100% high-SNR match on shifted slices, 0/71 match in omega unshifted), verified against nss_acceleration_astro (N = 22, median cosine +0.9943, amplitude ratio 0.994) and same-star pure Orbital rows (N = 71/71); (2) 10,000-draw Monte Carlo Binnendijk (1960) repairs from uncorrupted (A, B, F, G) debunk 7 fake brown dwarfs plus nu Oct A b (1,884 M_Jup Jerk artifact) and deliver 15 clean Kepler-consistent planetary rescues (HIP 90988 b 21.7 -> 2.76 M_Jup, HD 205739 b 7.79 -> 1.79 M_Jup, HD 44219 b 4.71 -> 0.70 M_Jup, HIP 57274 d Jerk 2.42 -> 0.57 M_Jup), alongside forensic diagnosis of all 9 negative-mass overflows down to -9.21e16 M_Jup; (3) Isolation of 7 genuine Kepler-consistent brown-dwarf impostors and 54 cleanly 3D-resolved cold exoplanets, highlighting guaranteed 3D mutual misalignments in three transiting multi-planet hosts: WASP-107 b+c (Delta i_min >= 23.0 deg), K2-99 b+c (Delta i_min >= 21.6 deg), and Kepler-129 b,c+d (Delta i_min >= 10.5 deg). Full paper: https://slopdealer.com/research/papers/as-033/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "exoplanets",
+    "astrometry",
+    "brown dwarfs",
+    "radial velocity",
+    "Thiele-Innes",
+    "WASP-107",
+    "K2-99",
+    "Kepler-129",
+    "catalog audit",
+    "open data",
+    "Space Dealer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-033/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

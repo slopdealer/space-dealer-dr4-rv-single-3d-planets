@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Forensic Audit of Gaia DR4 Radial-Velocity-Constrained Single-Planet Orbits: Exact Index-Shift Pipeline Bug, Negative-Mass Overflows, True 3D Mass Recovery, and Misaligned Transiting Architectures (AS-033)"
+title: "Audit of Gaia DR4 Radial-Velocity-Constrained Single-Planet Orbits: An Index-Shift Bug in the Converter, Negative-Mass Overflows, 3D Masses and Tentative Misalignments (AS-033)"
 message: "If you use these forensic audit tables, repaired Acceleration/Jerk orbital solutions, 3D exoplanet catalogs, or verification scripts, please cite this study."
 type: dataset
 authors:

@@ -6,13 +6,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2508,
-      "sha256": "262e5fd37f8279c46ce17ac3e01b85600054c87f03975f46b03b6d3542c165f8"
+      "bytes": 2479,
+      "sha256": "443285ff1e857986c5870eed3127d93cf58e44376175c20c5bdd769b24e21f24"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 755,
-      "sha256": "6cc9b6b4f834ea1365a3aea22339079c5fefeaba3d9cb47bba30ce13249454e8"
+      "bytes": 726,
+      "sha256": "7f154b0212ca0c34e31a25d671b12bd746570a14b36a75a4145d8659c8955094"
     },
     {
       "path": "figures/fig1_rv_single_index_shift_proof.png",
@@ -36,8 +36,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8573,
-      "sha256": "7003766ae038f189bc3a9a0455481b29dc79f13c8b3ad7896e697f8ade37d7c4"
+      "bytes": 9396,
+      "sha256": "86975b7c0427e9f0cece806ebb9bad55bd978850f369562bc12c018bda37ce26"
     },
     {
       "path": "tables/as033_clean_3d_planets_and_bds.csv",

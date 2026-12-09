@@ -5,6 +5,8 @@
 **Paper:** https://slopdealer.com/research/papers/as-033/
 **License:** MIT
 
+> **Correction notice (9 December 2026).** 5 objects are relabelled after a SIMBAD re-check; prior designations are credited for 3 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data archive for Space Dealer Astronomy Study AS-033, presenting a complete forensic audit of all `546` orbital solutions (`475` unique stars) in `gaiadr4.rv_constrained_single_systems` cross-matched against `gaiadr4.nss_acceleration_astro`, `gaiadr4.rv_combined_orbital_solutions`, `gaiadr4.nss_two_body_orbit`, `gaiadr4.gaia_source`, and the live NASA Exoplanet Archive `pscomppars` catalog (`6,476` confirmed planets).
@@ -34,3 +36,18 @@ python verify_as033.py
 ```
 
 Expected result: `16/16 PASS`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 8 objects with a specific SIMBAD type or at least five references: **5** are already known in the literature as the same kind of object and are now listed as independent recoveries, not discoveries; **3** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. Objects marked as named in the original text were already identified by a prior designation in this paper; for those, only the catalogue label changes. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `2131494313689868416` | Kepler-129 d | Kepler-129 | eruptive variable | 111 | **Known Object (Independent Recovery).** Already in the literature as Kepler-129 d, long-period jovian tilting inner sub-Neptunes (SIMBAD: Kepler-129, 111 references). This row is an independent recovery, not a new discovery. Named in the original text as Kepler-129. |
+| `6592695123423391616` | HD 205739 b | HD 205739 | high proper-motion star | 69 | **Known Object (Independent Recovery).** Already in the literature as HD 205739 b, RV Jupiter-mass planet known since 2008 (SIMBAD: HD 205739, 69 references). This row is an independent recovery, not a new discovery. Named in the original text as HD 205739. |
+| `6248534171318085376` | HD 141937 b | HD 141937B | brown dwarf candidate | 44 | **Known Object (Independent Recovery).** Already in the literature as HD 141937 b, RV companion already typed brown dwarf candidate by true-mass studies (SIMBAD: HD 141937B, 44 references). This row is an independent recovery, not a new discovery. |
+| `6703673951620872192` | HIP 90988 b | HD 170707b | planet | 5 | **Known Object (Independent Recovery).** Already in the literature as giant planet HD 170707 b (HIP 90988 b), EXPRESS/PPPS (SIMBAD: HD 170707b, 5 references). This row is an independent recovery, not a new discovery. |
+| `5977270148650362112` | GJ 2126 b | CD-35 11361b | planet | 1 | **Known Object (Independent Recovery).** Already in the literature as highly eccentric Jovian planet GJ 2126 b (SIMBAD: CD-35 11361b, 1 reference). This row is an independent recovery, not a new discovery. Named in the original text as GJ 2126 b. |
+| `3578638842054261248` | WASP-107 c | WASP-107 | high proper-motion star | 131 | Status unchanged. Named in the original text as WASP-107. |
+| `3620612011248988416` | K2-99 c | BD-04 3588b | planet | 30 | Status unchanged. |
+| `2207199228316679808` | TYC 4282-00605-1 b | NAME TYC 4282-605-1b | planet | 3 | Status unchanged. |

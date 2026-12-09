@@ -1,7 +1,7 @@
 {
   "title": "Audit of Gaia DR4 Radial-Velocity-Constrained Single-Planet Orbits: An Index-Shift Bug in the Converter, Negative-Mass Overflows, 3D Masses and Tentative Misalignments (AS-033)",
   "upload_type": "dataset",
-  "description": "Open-data archive for Space Dealer Astronomy Study AS-033 (Slop Dealer Research Institute, Perth, WA, Australia). Complete forensic audit of all 546 orbital solutions (475 unique stars) in gaiadr4.rv_constrained_single_systems cross-matched with gaiadr4.nss_acceleration_astro, gaiadr4.rv_combined_orbital_solutions, gaiadr4.nss_two_body_orbit, gaiadr4.gaia_source, and live NASA Exoplanet Archive pscomppars (6,476 confirmed planets). Key results: (1) Deterministic mathematical proof across all 4 Campbell elements (a0, i, Omega, omega) that all 58 Acceleration and 13 Jerk rows sliced hard-coded parameter indices [5:9] (100% high-SNR match on shifted slices, 0/71 match in omega unshifted), verified against nss_acceleration_astro (N = 22, median cosine +0.9943, amplitude ratio 0.994) and same-star pure Orbital rows (N = 71/71); (2) 10,000-draw Monte Carlo Binnendijk (1960) repairs from uncorrupted (A, B, F, G) debunk 7 fake brown dwarfs plus nu Oct A b (1,884 M_Jup Jerk artifact) and deliver 15 clean Kepler-consistent planetary rescues (HIP 90988 b 21.7 -> 2.76 M_Jup, HD 205739 b 7.79 -> 1.79 M_Jup, HD 44219 b 4.71 -> 0.70 M_Jup, HIP 57274 d Jerk 2.42 -> 0.57 M_Jup), alongside forensic diagnosis of all 9 negative-mass overflows down to -9.21e16 M_Jup; (3) Isolation of 7 genuine Kepler-consistent brown-dwarf impostors and 54 cleanly 3D-resolved cold exoplanets, highlighting guaranteed 3D mutual misalignments in three transiting multi-planet hosts: WASP-107 b+c (Delta i_min >= 23.0 deg), K2-99 b+c (Delta i_min >= 21.6 deg), and Kepler-129 b,c+d (Delta i_min >= 10.5 deg). Full paper: https://slopdealer.com/research/papers/as-033/",
+  "description": "Audits all 546 rows of Gaia DR4 rv_constrained_single_systems and shows that the published Campbell elements of all 58 Acceleration and 13 Jerk rows are shifted by two and four positions in the parameter vector, while the true Thiele-Innes constants are intact; 9 rows also carry negative-mass overflows. Inverting the intact constants removes 7 spurious brown dwarfs and gives repaired true masses for known planets such as HIP 90988 b (2.76 M_Jup) and HD 205739 b (1.79 M_Jup). The uncorrupted orbits give 3D masses for 54 known cold planets and 7 companions above 13 Jupiter masses by the astrometric orbit, though RV amplitude plus Gaia inclination leaves only HD 141937 b clearly in the brown-dwarf range. Minimum mutual inclinations of 23 deg for WASP-107 b and c and 21.6 deg for K2-99 b and c are tentative, because the astrometric orbit sizes exceed the radial-velocity prediction by factors of 1.7 to 1.8. Version 1.1.0 (2026-12-09) carries the revised title and summary and a correction notice with cross-references to earlier work. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-033/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -29,5 +29,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
